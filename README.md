@@ -94,5 +94,3 @@
 </picture>
 
 </div>
-
-> **Note:** Statistics, languages, and contribution calendar are currently showing **labelled sample data** because `GITHUB_TOKEN` was not provided during generation. Run the GitHub Actions workflow (or set `GITHUB_TOKEN`) to populate live GitHub metrics.
