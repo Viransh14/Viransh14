@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Viransh Jain — Animated GitHub Profile Preview</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --ui-bg: #05070a;
+      --ui-border: #212b3a;
+      --ui-text: #e6edf3;
+      --ui-muted: #8b949e;
+      --ui-accent: #58a6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: var(--ui-bg);
+      color: var(--ui-text);
+      padding: 20px;
+    }
+    .toolbar {
+      max-width: 1840px;
+      margin: 0 auto 20px;
+      padding: 12px 18px;
+      border: 1px solid var(--ui-border);
+      border-radius: 12px;
+      background: #0d1117;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .toolbar h1 {
+      font-size: 14px;
+      margin: 0;
+      color: var(--ui-text);
+    }
+    .toolbar p {
+      font-size: 11px;
+      margin: 2px 0 0;
+      color: var(--ui-muted);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    button {
+      font: inherit;
+      font-size: 11px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--ui-border);
+      background: #121821;
+      color: var(--ui-text);
+      cursor: pointer;
+    }
+    button.active {
+      border-color: var(--ui-accent);
+      color: #79c0ff;
+      background: #132238;
+    }
+    .grid {
+      max-width: 1840px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    body.mode-single .grid {
+      grid-template-columns: minmax(0, 912px);
+      justify-content: center;
+    }
+    body.mode-dark .theme-light { display: none; }
+    body.mode-light .theme-dark { display: none; }
+    body.mode-mobile .grid {
+      grid-template-columns: minmax(0, 400px);
+      justify-content: center;
+    }
+    body.mode-mobile .toolbar {
+      max-width: 400px;
+      padding: 10px 12px;
+    }
+    body.mode-mobile .toolbar h1 {
+      font-size: 12.5px;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
+    }
+    body.mode-mobile .toolbar p {
+      font-size: 10px;
+      line-height: 1.4;
+    }
+    .theme-pane {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #212b3a;
+    }
+    .theme-dark { background: #080b10; color: #e6edf3; }
+    .theme-light { background: #ffffff; color: #1f2328; border-color: #d0d7de; }
+    .pane-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      font-size: 11px;
+      border-bottom: 1px solid rgba(139, 148, 158, 0.25);
+    }
+    .pane-label .dot {
+      width: 8px; height: 8px; border-radius: 50%; background: #58a6ff;
+    }
+    .theme-light .pane-label .dot { background: #0969da; }
+    .badge {
+      margin-left: auto;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 10px;
+      border: 1px solid currentColor;
+      opacity: 0.8;
+    }
+    .readme-sheet {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      max-width: 896px;
+      margin: 0 auto;
+    }
+    .full { width: 100%; height: auto; display: block; }
+    .row-two {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .half { width: 100%; height: auto; display: block; }
+    .card-link { display: block; text-decoration: none; }
+    .card-link img { width: 100%; height: auto; display: block; }
+    .section-title {
+      margin: 6px 0 -4px;
+      text-align: center;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .contact-link img {
+      width: min(310px, 100%);
+      height: auto;
+      display: block;
+    }
+    @media (max-width: 1100px) {
+      .grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 520px) {
+      body { padding: 10px; }
+      .row-two { grid-template-columns: 1fr; }
+    }
+    body.mode-mobile .row-two { grid-template-columns: 1fr; }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div>
+      <h1>Viransh Jain (@Viransh14) — Animated Profile Preview</h1>
+      <p>GitHub README width (~896px) · Pure CSS SVG keyframes · 12s synchronized loop · Reduced-motion safe</p>
+    </div>
+    <div class="controls">
+      <button data-mode="both" class="active">Side-by-Side</button>
+      <button data-mode="dark">Dark Only</button>
+      <button data-mode="light">Light Only</button>
+      <button data-mode="mobile">Mobile (400px)</button>
+    </div>
+  </header>
+  <main class="grid">
+    
+      <section class="theme-pane theme-dark" data-theme="dark">
+        <div class="pane-label">
+          <span class="dot"></span>
+          <span>Dark Mode · #080B10</span>
+          <span class="badge">SAMPLE DATA</span>
+        </div>
+        <div class="readme-sheet">
+          <img class="full" src="cards/header-dark.svg" alt="Header">
+          <img class="full" src="cards/about-dark.svg" alt="About">
+          <img class="full" src="cards/tech-dark.svg" alt="Tech Stack">
+          <div class="row-two">
+            <img class="half" src="cards/stats-dark.svg" alt="GitHub Statistics">
+            <img class="half" src="cards/languages-dark.svg" alt="Languages">
+          </div>
+          <img class="full" src="cards/streak-dark.svg" alt="Contribution Streak">
+          <h3 class="section-title">Featured Projects</h3>
+          <div class="row-two projects-grid">
+            <a class="card-link half" href="https://github.com/Viransh14/Ecosort-AI" target="_blank" rel="noopener noreferrer"><img src="cards/project-1-dark.svg" alt="EcoSort AI"></a>
+<a class="card-link half" href="https://github.com/Viransh14/LaunchProof" target="_blank" rel="noopener noreferrer"><img src="cards/project-2-dark.svg" alt="LaunchProof"></a>
+<a class="card-link half" href="https://github.com/Viransh14/Smart-Cleaning-Robot-AI-ML-Lab-" target="_blank" rel="noopener noreferrer"><img src="cards/project-3-dark.svg" alt="Smart Cleaning Robot"></a>
+<a class="card-link half" href="https://github.com/Viransh14/Synthetic-Vulnerability-Scanner" target="_blank" rel="noopener noreferrer"><img src="cards/project-4-dark.svg" alt="Synthetic Vulnerability Scanner"></a>
+          </div>
+          <h3 class="section-title">Connect</h3><div class="contact-row"><a class="contact-link" href="https://github.com/Viransh14" target="_blank" rel="noopener noreferrer"><img src="cards/contact-github-dark.svg" alt="GitHub"></a></div>
+          <img class="full" src="cards/footer-dark.svg" alt="Footer">
+        </div>
+      </section>
+    
+    
+      <section class="theme-pane theme-light" data-theme="light">
+        <div class="pane-label">
+          <span class="dot"></span>
+          <span>Light Mode · #FFFFFF</span>
+          <span class="badge">SAMPLE DATA</span>
+        </div>
+        <div class="readme-sheet">
+          <img class="full" src="cards/header-light.svg" alt="Header">
+          <img class="full" src="cards/about-light.svg" alt="About">
+          <img class="full" src="cards/tech-light.svg" alt="Tech Stack">
+          <div class="row-two">
+            <img class="half" src="cards/stats-light.svg" alt="GitHub Statistics">
+            <img class="half" src="cards/languages-light.svg" alt="Languages">
+          </div>
+          <img class="full" src="cards/streak-light.svg" alt="Contribution Streak">
+          <h3 class="section-title">Featured Projects</h3>
+          <div class="row-two projects-grid">
+            <a class="card-link half" href="https://github.com/Viransh14/Ecosort-AI" target="_blank" rel="noopener noreferrer"><img src="cards/project-1-light.svg" alt="EcoSort AI"></a>
+<a class="card-link half" href="https://github.com/Viransh14/LaunchProof" target="_blank" rel="noopener noreferrer"><img src="cards/project-2-light.svg" alt="LaunchProof"></a>
+<a class="card-link half" href="https://github.com/Viransh14/Smart-Cleaning-Robot-AI-ML-Lab-" target="_blank" rel="noopener noreferrer"><img src="cards/project-3-light.svg" alt="Smart Cleaning Robot"></a>
+<a class="card-link half" href="https://github.com/Viransh14/Synthetic-Vulnerability-Scanner" target="_blank" rel="noopener noreferrer"><img src="cards/project-4-light.svg" alt="Synthetic Vulnerability Scanner"></a>
+          </div>
+          <h3 class="section-title">Connect</h3><div class="contact-row"><a class="contact-link" href="https://github.com/Viransh14" target="_blank" rel="noopener noreferrer"><img src="cards/contact-github-light.svg" alt="GitHub"></a></div>
+          <img class="full" src="cards/footer-light.svg" alt="Footer">
+        </div>
+      </section>
+    
+  </main>
+  <script>
+    const buttons = document.querySelectorAll('button[data-mode]');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const mode = btn.dataset.mode;
+        document.body.className = '';
+        if (mode === 'dark') document.body.classList.add('mode-single', 'mode-dark');
+        if (mode === 'light') document.body.classList.add('mode-single', 'mode-light');
+        if (mode === 'mobile') document.body.classList.add('mode-mobile', 'mode-dark');
+      });
+    });
+  </script>
+</body>
+</html>

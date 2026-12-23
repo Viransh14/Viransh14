@@ -1,0 +1,66 @@
+name: Update Animated Profile Cards
+
+on:
+  schedule:
+    # Runs once daily at 00:30 UTC (06:00 IST)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "profile/cards/**"
+      - "profile/data/**"
+      - "profile/preview.html"
+      - "README.md"
+      - "docs/**"
+      - "**.md"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-cards:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch GitHub profile data via GraphQL
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node profile/fetch.mjs --fallback-unavailable
+
+      - name: Render animated SVG cards and README
+        run: node profile/render.mjs
+
+      - name: Run validation and test suite
+        run: npm test
+
+      - name: Commit updated profile cards if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards/ profile/data/ profile/preview.html
+          if git diff --cached --quiet; then
+            echo "No changes to profile cards."
+          else
+            git commit -m "chore(profile): update animated profile cards [skip ci]"
+            git push origin HEAD:${{ github.ref_name }}
+          fi

@@ -1,0 +1,188 @@
+{
+  "profile": {
+    "fullName": "Viransh Jain",
+    "headerName": "VIRANSH",
+    "username": "Viransh14",
+    "role": "AI & Data Science Developer",
+    "education": "B.Tech Computer Science and Engineering, VIT Chennai",
+    "location": "India",
+    "tagline": "Building intelligent systems, one commit at a time.",
+    "githubUrl": "https://github.com/Viransh14",
+    "timezone": "Asia/Kolkata",
+    "interests": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Data Science",
+      "Software Engineering",
+      "Automation",
+      "Research",
+      "Entrepreneurship"
+    ]
+  },
+  "about": [
+    {
+      "id": "a7f3c91",
+      "branch": "main",
+      "isHead": true,
+      "tag": "HEAD -> main",
+      "message": "Building FORGE — an AI-powered project execution and automation engine.",
+      "detail": "workflow automation · autonomous execution · developer tooling"
+    },
+    {
+      "id": "5b2e804",
+      "branch": "research",
+      "isHead": false,
+      "tag": "research",
+      "message": "Exploring explainable AI, machine learning and data science research.",
+      "detail": "interpretability · empirical evaluation · applied ML"
+    },
+    {
+      "id": "3c9d1fa",
+      "branch": "main",
+      "isHead": false,
+      "tag": "",
+      "message": "Developing practical full-stack applications and intelligent systems.",
+      "detail": "TypeScript · Python · Next.js · Supabase"
+    },
+    {
+      "id": "1e4a0b2",
+      "branch": "main",
+      "isHead": false,
+      "tag": "vit-chennai",
+      "message": "Pursuing Computer Science and Engineering at VIT Chennai.",
+      "detail": "B.Tech CSE · India"
+    }
+  ],
+  "technologies": [
+    { "name": "Python", "slug": "python" },
+    { "name": "C", "slug": "c" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "Java", "slug": "java" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "SQL", "slug": "sql" },
+    { "name": "Supabase", "slug": "supabase" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Git", "slug": "git" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Google Cloud", "slug": "googlecloud" }
+  ],
+  "featuredProjects": [
+    {
+      "repo": "Ecosort-AI",
+      "title": "EcoSort AI",
+      "url": "https://github.com/Viransh14/Ecosort-AI",
+      "description": "Intelligent campus waste management platform built with Next.js, TypeScript, and Supabase.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Supabase", "Campus AI"],
+      "verifiedFromApi": true
+    },
+    {
+      "repo": "LaunchProof",
+      "title": "LaunchProof",
+      "url": "https://github.com/Viransh14/LaunchProof",
+      "description": "Lightweight AI-powered startup idea validation web application with structured feedback.",
+      "language": "JavaScript",
+      "tags": ["AI", "Startups", "Web App"],
+      "verifiedFromApi": true
+    },
+    {
+      "repo": "Smart-Cleaning-Robot-AI-ML-Lab-",
+      "title": "Smart Cleaning Robot",
+      "url": "https://github.com/Viransh14/Smart-Cleaning-Robot-AI-ML-Lab-",
+      "description": "AI/ML lab project exploring search algorithms and experiments for autonomous cleaning.",
+      "language": "Python",
+      "tags": ["AI Search", "Simulation", "Python"],
+      "verifiedFromApi": true
+    },
+    {
+      "repo": "Synthetic-Vulnerability-Scanner",
+      "title": "Synthetic Vulnerability Scanner",
+      "url": "https://github.com/Viransh14/Synthetic-Vulnerability-Scanner",
+      "description": "Hybrid SAST platform fusing deterministic security rules with local LLM analysis for Java.",
+      "language": "Python",
+      "tags": ["SAST", "Local LLM", "Security"],
+      "verifiedFromApi": true,
+      "note": "Selected from verified public repositories because FORGE was not publicly available."
+    }
+  ],
+  "contact": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "value": "@Viransh14",
+      "url": "https://github.com/Viransh14",
+      "icon": "github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "value": "",
+      "url": "",
+      "icon": "linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "value": "",
+      "url": "",
+      "icon": "email"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "value": "",
+      "url": "",
+      "icon": "instagram"
+    }
+  ],
+  "visual": {
+    "animationCycleSec": 12,
+    "portrait": {
+      "path": "profile/avatar.jpg",
+      "gridSize": 40,
+      "crop": {
+        "leftRatio": 0.31,
+        "topRatio": 0.13,
+        "sizeRatio": 0.36
+      },
+      "contrast": 1.18,
+      "gamma": 1.0,
+      "backgroundThreshold": 244
+    },
+    "themes": {
+      "dark": {
+        "background": "#080B10",
+        "card": "#0D1117",
+        "surface": "#121821",
+        "border": "#212B3A",
+        "borderSubtle": "#1A2330",
+        "textPrimary": "#E6EDF3",
+        "textSecondary": "#8B949E",
+        "accent": "#58A6FF",
+        "accentText": "#79C0FF",
+        "cellEmpty": "#131922",
+        "success": "#3FB950",
+        "warning": "#D29922"
+      },
+      "light": {
+        "background": "#FFFFFF",
+        "card": "#F6F8FA",
+        "surface": "#FFFFFF",
+        "border": "#D0D7DE",
+        "borderSubtle": "#DFE5EC",
+        "textPrimary": "#1F2328",
+        "textSecondary": "#59636E",
+        "accent": "#0969DA",
+        "accentText": "#0550AE",
+        "cellEmpty": "#EBEDF0",
+        "success": "#1A7F37",
+        "warning": "#9A6700"
+      }
+    }
+  }
+}
