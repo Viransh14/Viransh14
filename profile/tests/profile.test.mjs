@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -59,6 +60,22 @@ test('All generated SVG cards pass strict XML, no-JS, no-external-resource, and 
         !/<(?:g|rect|text|circle|path)[^>]*transform="translate[^>]*class="[^"]*anim-done[^"]*"/.test(svg),
       `${file} must not combine SVG transform="translate(...)" with animated class .anim-done on the same node`,
     );
+    const waveRuleStart = /@keyframes\s+(?:pReveal|langWave)\d+\s*\{/g;
+    let wm;
+    while ((wm = waveRuleStart.exec(svg)) !== null) {
+      let depth = 1;
+      let pos = wm.index + wm[0].length;
+      while (pos < svg.length && depth > 0) {
+        if (svg[pos] === '{') depth += 1;
+        else if (svg[pos] === '}') depth -= 1;
+        pos += 1;
+      }
+      const block = svg.slice(wm.index, pos);
+      assert.ok(
+        !/\bscale\s*\(/.test(block),
+        `${file} must animate grid wave bands with opacity only (found scale() in ${wm[0].trim()})`,
+      );
+    }
   }
 });
 
@@ -302,12 +319,17 @@ test('README uses GitHub-compatible picture elements, valid image paths, and omi
   assert.ok(!/<script/i.test(readme));
   assert.ok(!/<style/i.test(readme));
 
-  // Verify every referenced card path exists in profile/cards/.
-  const refs = [...readme.matchAll(/(?:src|srcset)="(profile\/cards\/[^"]+\.svg)"/g)].map((m) => m[1]);
+  // Verify every referenced card path exists in profile/cards/ and cache-buster hash matches.
+  const refs = [...readme.matchAll(/(?:src|srcset)="(profile\/cards\/([^"?]+\.svg)(?:\?v=([0-9a-f]{8}))?)"/g)];
   assert.ok(refs.length >= 20, `Expected >=20 card refs in README, got ${refs.length}`);
   const cardFiles = new Set(await readdir(CARDS_DIR));
-  for (const ref of refs) {
-    assert.ok(cardFiles.has(path.basename(ref)), `Missing card referenced in README: ${ref}`);
+  for (const [, , fileName, hash] of refs) {
+    assert.ok(cardFiles.has(fileName), `Missing card referenced in README: profile/cards/${fileName}`);
+    if (hash) {
+      const content = await readFile(path.join(CARDS_DIR, fileName), 'utf8');
+      const expectedHash = createHash('sha256').update(content).digest('hex').slice(0, 8);
+      assert.equal(hash, expectedHash, `Cache-buster hash mismatch for ${fileName}`);
+    }
   }
 
   // Verify project links match config.

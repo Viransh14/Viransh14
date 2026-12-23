@@ -32,6 +32,7 @@ export function wrapSvg({
     .t-accent { fill: ${theme.accentText}; }
     .t-muted { fill: ${theme.textSecondary}; opacity: 0.82; }
     .card-bg { fill: ${theme.card}; }
+    /* Honors OS/browser Reduced Motion (e.g. Windows MinAnimate=0 / Animation effects OFF). */
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation: none !important;
