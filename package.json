@@ -1,0 +1,25 @@
+{
+  "name": "viransh14-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic animated SVG GitHub profile README generator for Viransh14",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "fetch:sample": "node profile/fetch.mjs --sample",
+    "fetch:unavailable": "node profile/fetch.mjs --unavailable",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "test": "node --test profile/tests/*.test.mjs",
+    "preview": "node profile/serve.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}
