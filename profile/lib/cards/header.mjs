@@ -119,13 +119,11 @@ export function renderHeaderCard({ config, theme, portrait, fontCss }) {
       const end = fmtNum(start * 1 + 9, 1);
       return `
         @keyframes pReveal${idx} {
-          0%, ${start}% { opacity: 0.10; transform: scale(0.985); }
-          ${end}%, 88% { opacity: 1; transform: scale(1); }
-          95%, 100% { opacity: 0.10; transform: scale(0.985); }
+          0%, ${start}% { opacity: 0.10; }
+          ${end}%, 88% { opacity: 1; }
+          95%, 100% { opacity: 0.10; }
         }
         .p-band-${idx} {
-          transform-box: fill-box;
-          transform-origin: center;
           animation: pReveal${idx} ${cycle}s cubic-bezier(0.22, 1, 0.36, 1) infinite;
         }
       `;

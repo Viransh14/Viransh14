@@ -169,7 +169,7 @@
   <header class="toolbar">
     <div>
       <h1>Viransh Jain (@Viransh14) — Animated Profile Preview</h1>
-      <p>GitHub README width (~896px) · Pure CSS SVG keyframes · 12s synchronized loop · Reduced-motion safe</p>
+      <p>GitHub README width (~896px) · Pure CSS SVG keyframes · 12s synchronized loop · <span id="motion-status">Checking motion preference…</span></p>
     </div>
     <div class="controls">
       <button data-mode="both" class="active">Side-by-Side</button>
@@ -249,6 +249,16 @@
         if (mode === 'mobile') document.body.classList.add('mode-mobile', 'mode-dark');
       });
     });
+    const motionEl = document.getElementById('motion-status');
+    const motionMq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const syncMotion = () => {
+      motionEl.textContent = motionMq.matches
+        ? 'OS Reduced Motion: ON (cards pause on completed static frame)'
+        : 'OS Reduced Motion: OFF (animations active)';
+      motionEl.style.color = motionMq.matches ? '#d29922' : '#3fb950';
+    };
+    syncMotion();
+    motionMq.addEventListener?.('change', syncMotion);
   </script>
 </body>
 </html>

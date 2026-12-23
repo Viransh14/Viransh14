@@ -38,13 +38,11 @@ export function renderLanguagesCard({ config, data, theme, fontCss }) {
       const end = fmtNum(start * 1 + 8, 1);
       return `
         @keyframes langWave${w} {
-          0%, ${start}% { opacity: 0.1; transform: scale(0.92); }
-          ${end}%, 88% { opacity: 1; transform: scale(1); }
-          95%, 100% { opacity: 0.1; transform: scale(0.92); }
+          0%, ${start}% { opacity: 0.10; }
+          ${end}%, 88% { opacity: 1; }
+          95%, 100% { opacity: 0.10; }
         }
         .lang-wave-${w} {
-          transform-box: fill-box;
-          transform-origin: center;
           animation: langWave${w} ${cycle}s cubic-bezier(0.22, 1, 0.36, 1) infinite;
         }
       `;

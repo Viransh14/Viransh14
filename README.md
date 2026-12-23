@@ -2,48 +2,48 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-  <img alt="Viransh Jain — AI &amp; Data Science Developer. Building intelligent systems, one commit at a time." src="profile/cards/header-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg?v=91f19fcd">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg?v=96817dbb">
+  <img alt="Viransh Jain — AI &amp; Data Science Developer. Building intelligent systems, one commit at a time." src="profile/cards/header-dark.svg?v=91f19fcd" width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
-  <img alt="About Viransh Jain — animated git log graph" src="profile/cards/about-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg?v=afd762a7">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg?v=db63cc43">
+  <img alt="About Viransh Jain — animated git log graph" src="profile/cards/about-dark.svg?v=afd762a7" width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/tech-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/tech-light.svg">
-  <img alt="Technology stack: Python, C, C++, Java, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, SQL, Supabase, Docker, Git, Linux, Google Cloud" src="profile/cards/tech-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/tech-dark.svg?v=c21f7b08">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/tech-light.svg?v=a2a67656">
+  <img alt="Technology stack: Python, C, C++, Java, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, SQL, Supabase, Docker, Git, Linux, Google Cloud" src="profile/cards/tech-dark.svg?v=c21f7b08" width="100%">
 </picture>
 
 <br>
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img alt="GitHub statistics for Viransh14" src="profile/cards/stats-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=8ba430cf">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=5f0249c9">
+  <img alt="GitHub statistics for Viransh14" src="profile/cards/stats-dark.svg?v=8ba430cf" width="49%">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img alt="Top programming languages for Viransh14" src="profile/cards/languages-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=cca16a4a">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg?v=3046b309">
+  <img alt="Top programming languages for Viransh14" src="profile/cards/languages-dark.svg?v=cca16a4a" width="49%">
 </picture>
 </p>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img alt="Contribution streak calendar for Viransh14" src="profile/cards/streak-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=c9d9ca7a">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=7f61143b">
+  <img alt="Contribution streak calendar for Viransh14" src="profile/cards/streak-dark.svg?v=c9d9ca7a" width="100%">
 </picture>
 
 <br>
@@ -52,24 +52,24 @@
 
 <p align="center">
 <a href="https://github.com/Viransh14/Ecosort-AI"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-  <img alt="EcoSort AI: Intelligent campus waste management platform built with Next.js, TypeScript, and Supabase." src="profile/cards/project-1-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg?v=ec5addbc">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg?v=5f009f1f">
+  <img alt="EcoSort AI: Intelligent campus waste management platform built with Next.js, TypeScript, and Supabase." src="profile/cards/project-1-dark.svg?v=ec5addbc" width="49%">
 </picture></a>
 <a href="https://github.com/Viransh14/LaunchProof"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-  <img alt="LaunchProof: Lightweight AI-powered startup idea validation web application with structured feedback." src="profile/cards/project-2-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg?v=a712b155">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg?v=0c518027">
+  <img alt="LaunchProof: Lightweight AI-powered startup idea validation web application with structured feedback." src="profile/cards/project-2-dark.svg?v=a712b155" width="49%">
 </picture></a>
 <a href="https://github.com/Viransh14/Smart-Cleaning-Robot-AI-ML-Lab-"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-  <img alt="Smart Cleaning Robot: AI/ML lab project exploring search algorithms and experiments for autonomous cleaning." src="profile/cards/project-3-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg?v=7e202751">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg?v=431f04e3">
+  <img alt="Smart Cleaning Robot: AI/ML lab project exploring search algorithms and experiments for autonomous cleaning." src="profile/cards/project-3-dark.svg?v=7e202751" width="49%">
 </picture></a>
 <a href="https://github.com/Viransh14/Synthetic-Vulnerability-Scanner"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-  <img alt="Synthetic Vulnerability Scanner: Hybrid SAST platform fusing deterministic security rules with local LLM analysis for Java." src="profile/cards/project-4-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg?v=77046a2b">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg?v=c7f36ea4">
+  <img alt="Synthetic Vulnerability Scanner: Hybrid SAST platform fusing deterministic security rules with local LLM analysis for Java." src="profile/cards/project-4-dark.svg?v=77046a2b" width="49%">
 </picture></a>
 </p>
 
@@ -79,18 +79,18 @@
 
 <p align="center">
 <a href="https://github.com/Viransh14"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contact-github-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/contact-github-light.svg">
-  <img alt="GitHub: @Viransh14" src="profile/cards/contact-github-dark.svg" width="310">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contact-github-dark.svg?v=2c7d9d5b">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/contact-github-light.svg?v=4f7fa9d4">
+  <img alt="GitHub: @Viransh14" src="profile/cards/contact-github-dark.svg?v=2c7d9d5b" width="310">
 </picture></a>
 </p>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
-  <img alt="Animated terminal footer: git push origin main — Everything up-to-date." src="profile/cards/footer-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg?v=b21d7068">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg?v=94024c0e">
+  <img alt="Animated terminal footer: git push origin main — Everything up-to-date." src="profile/cards/footer-dark.svg?v=b21d7068" width="100%">
 </picture>
 
 </div>
