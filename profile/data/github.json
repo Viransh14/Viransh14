@@ -4,10 +4,10 @@
   "isSample": false,
   "isUnavailable": false,
   "note": "Fetched via GitHub GraphQL API (trailing 12-month contribution window; public non-fork owned repositories).",
-  "fetchedAt": "2026-12-23T16:30:23.453Z",
+  "fetchedAt": "2026-12-24T06:30:41.718Z",
   "timeZone": "Asia/Kolkata",
-  "today": "2026-12-23",
-  "window": "2025-12-23..2026-12-23",
+  "today": "2026-12-24",
+  "window": "2025-12-24..2026-12-24",
   "user": {
     "login": "Viransh14",
     "name": "Viransh Jain",
@@ -15,11 +15,11 @@
     "followers": 2
   },
   "stats": {
-    "commits": 62,
+    "commits": 69,
     "pullRequests": 7,
     "issues": 1,
-    "stars": 21,
-    "repositories": 19,
+    "stars": 22,
+    "repositories": 20,
     "followers": 2,
     "restrictedContributions": 20
   },
@@ -31,12 +31,12 @@
     },
     {
       "name": "HTML",
-      "bytes": 788225,
+      "bytes": 788760,
       "color": "#e34c26"
     },
     {
       "name": "JavaScript",
-      "bytes": 758450,
+      "bytes": 760442,
       "color": "#f1e05a"
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "name": "C",
-      "bytes": 14456,
+      "bytes": 15017,
       "color": "#555555"
     },
     {
@@ -71,15 +71,10 @@
     }
   ],
   "calendar": {
-    "totalContributions": 108,
+    "totalContributions": 116,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-23",
-            "contributionCount": 0,
-            "weekday": 2
-          },
           {
             "date": "2025-12-24",
             "contributionCount": 0,
@@ -2112,6 +2107,11 @@
             "date": "2026-12-23",
             "contributionCount": 17,
             "weekday": 3
+          },
+          {
+            "date": "2026-12-24",
+            "contributionCount": 8,
+            "weekday": 4
           }
         ]
       }
@@ -2144,6 +2144,15 @@
       "forks": 0,
       "pushedAt": "2026-06-11T04:55:09Z",
       "primaryLanguage": "TypeScript"
+    },
+    {
+      "name": "DSA-Solutions",
+      "url": "https://github.com/Viransh14/DSA-Solutions",
+      "description": "My Data Structures and Algorithms solutions from LeetCode and GeeksforGeeks",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-24T06:15:12Z",
+      "primaryLanguage": "C"
     },
     {
       "name": "EcoPilot",
@@ -2277,7 +2286,7 @@
       "description": "My personal GitHub profile",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-23T16:30:06Z",
+      "pushedAt": "2026-12-23T16:30:28Z",
       "primaryLanguage": "JavaScript"
     },
     {
