@@ -4,10 +4,10 @@
   "isSample": false,
   "isUnavailable": false,
   "note": "Fetched via GitHub GraphQL API (trailing 12-month contribution window; public non-fork owned repositories).",
-  "fetchedAt": "2026-12-24T06:30:41.718Z",
+  "fetchedAt": "2026-12-25T06:38:46.531Z",
   "timeZone": "Asia/Kolkata",
-  "today": "2026-12-24",
-  "window": "2025-12-24..2026-12-24",
+  "today": "2026-12-25",
+  "window": "2025-12-25..2026-12-25",
   "user": {
     "login": "Viransh14",
     "name": "Viransh Jain",
@@ -15,11 +15,11 @@
     "followers": 2
   },
   "stats": {
-    "commits": 69,
+    "commits": 75,
     "pullRequests": 7,
     "issues": 1,
-    "stars": 22,
-    "repositories": 20,
+    "stars": 24,
+    "repositories": 22,
     "followers": 2,
     "restrictedContributions": 20
   },
@@ -41,7 +41,7 @@
     },
     {
       "name": "Python",
-      "bytes": 208676,
+      "bytes": 477085,
       "color": "#3572A5"
     },
     {
@@ -61,8 +61,13 @@
     },
     {
       "name": "C",
-      "bytes": 15017,
+      "bytes": 15805,
       "color": "#555555"
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 10982,
+      "color": "#012456"
     },
     {
       "name": "Batchfile",
@@ -71,15 +76,10 @@
     }
   ],
   "calendar": {
-    "totalContributions": 116,
+    "totalContributions": 124,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-24",
-            "contributionCount": 0,
-            "weekday": 3
-          },
           {
             "date": "2025-12-25",
             "contributionCount": 0,
@@ -2110,8 +2110,13 @@
           },
           {
             "date": "2026-12-24",
-            "contributionCount": 8,
+            "contributionCount": 16,
             "weekday": 4
+          },
+          {
+            "date": "2026-12-25",
+            "contributionCount": 0,
+            "weekday": 5
           }
         ]
       }
@@ -2200,6 +2205,15 @@
       "primaryLanguage": "JavaScript"
     },
     {
+      "name": "LeetCode-Daily",
+      "url": "https://github.com/Viransh14/LeetCode-Daily",
+      "description": "A native Windows productivity utility that enforces daily LeetCode practice through persistent desktop reminders, automatic submission verification and streak tracking.",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-24T07:50:30Z",
+      "primaryLanguage": "Python"
+    },
+    {
       "name": "MDP-website",
       "url": "https://github.com/Viransh14/MDP-website",
       "description": null,
@@ -2225,6 +2239,15 @@
       "forks": 0,
       "pushedAt": "2026-05-25T16:58:20Z",
       "primaryLanguage": "HTML"
+    },
+    {
+      "name": "RecallAI",
+      "url": "https://github.com/Viransh14/RecallAI",
+      "description": null,
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-24T07:21:51Z",
+      "primaryLanguage": null
     },
     {
       "name": "Sentinel-One",
@@ -2286,7 +2309,7 @@
       "description": "My personal GitHub profile",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-23T16:30:28Z",
+      "pushedAt": "2026-12-24T06:30:47Z",
       "primaryLanguage": "JavaScript"
     },
     {
