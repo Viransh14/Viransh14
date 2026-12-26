@@ -41,9 +41,9 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=ee672f2c">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=54ded5ae">
-  <img alt="Contribution streak calendar for Viransh14" src="profile/cards/streak-dark.svg?v=ee672f2c" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=0bf604d5">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=bc63a54e">
+  <img alt="Contribution streak calendar for Viransh14" src="profile/cards/streak-dark.svg?v=0bf604d5" width="100%">
 </picture>
 
 <br>
