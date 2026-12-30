@@ -27,23 +27,23 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=13de9e8f">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=05937854">
-  <img alt="GitHub statistics for Viransh14" src="profile/cards/stats-dark.svg?v=13de9e8f" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=fb985607">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=f2c76609">
+  <img alt="GitHub statistics for Viransh14" src="profile/cards/stats-dark.svg?v=fb985607" width="49%">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=8cca367d">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg?v=0b4f6680">
-  <img alt="Top programming languages for Viransh14" src="profile/cards/languages-dark.svg?v=8cca367d" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=b35351e0">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg?v=2c51c90a">
+  <img alt="Top programming languages for Viransh14" src="profile/cards/languages-dark.svg?v=b35351e0" width="49%">
 </picture>
 </p>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=d21acb57">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=834a44bc">
-  <img alt="Contribution streak calendar for Viransh14" src="profile/cards/streak-dark.svg?v=d21acb57" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=aad99e51">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=fe305128">
+  <img alt="Contribution streak calendar for Viransh14" src="profile/cards/streak-dark.svg?v=aad99e51" width="100%">
 </picture>
 
 <br>

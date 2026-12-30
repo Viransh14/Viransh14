@@ -4,10 +4,10 @@
   "isSample": false,
   "isUnavailable": false,
   "note": "Fetched via GitHub GraphQL API (trailing 12-month contribution window; public non-fork owned repositories).",
-  "fetchedAt": "2026-12-29T07:29:56.438Z",
+  "fetchedAt": "2026-12-30T06:56:41.218Z",
   "timeZone": "Asia/Kolkata",
-  "today": "2026-12-29",
-  "window": "2025-12-29..2026-12-29",
+  "today": "2026-12-30",
+  "window": "2025-12-30..2026-12-30",
   "user": {
     "login": "Viransh14",
     "name": "Viransh Jain",
@@ -15,13 +15,13 @@
     "followers": 2
   },
   "stats": {
-    "commits": 82,
+    "commits": 84,
     "pullRequests": 9,
     "issues": 1,
     "stars": 23,
     "repositories": 21,
     "followers": 2,
-    "restrictedContributions": 33
+    "restrictedContributions": 44
   },
   "languages": [
     {
@@ -76,20 +76,15 @@
     },
     {
       "name": "C++",
-      "bytes": 447,
+      "bytes": 1532,
       "color": "#f34b7d"
     }
   ],
   "calendar": {
-    "totalContributions": 145,
+    "totalContributions": 158,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-29",
-            "contributionCount": 0,
-            "weekday": 1
-          },
           {
             "date": "2025-12-30",
             "contributionCount": 0,
@@ -2120,8 +2115,13 @@
           },
           {
             "date": "2026-12-29",
-            "contributionCount": 0,
+            "contributionCount": 12,
             "weekday": 2
+          },
+          {
+            "date": "2026-12-30",
+            "contributionCount": 1,
+            "weekday": 3
           }
         ]
       }
@@ -2161,8 +2161,8 @@
       "description": "My Data Structures and Algorithms solutions from LeetCode and GeeksforGeeks",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-28T15:56:24Z",
-      "primaryLanguage": "C"
+      "pushedAt": "2026-12-29T16:11:51Z",
+      "primaryLanguage": "C++"
     },
     {
       "name": "EcoPilot",
@@ -2305,7 +2305,7 @@
       "description": "My personal GitHub profile",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-28T07:07:49Z",
+      "pushedAt": "2026-12-29T07:30:01Z",
       "primaryLanguage": "JavaScript"
     },
     {
