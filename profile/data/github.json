@@ -4,10 +4,10 @@
   "isSample": false,
   "isUnavailable": false,
   "note": "Fetched via GitHub GraphQL API (trailing 12-month contribution window; public non-fork owned repositories).",
-  "fetchedAt": "2026-12-30T06:56:41.218Z",
+  "fetchedAt": "2026-12-31T06:58:37.699Z",
   "timeZone": "Asia/Kolkata",
-  "today": "2026-12-30",
-  "window": "2025-12-30..2026-12-30",
+  "today": "2026-12-31",
+  "window": "2025-12-31..2026-12-31",
   "user": {
     "login": "Viransh14",
     "name": "Viransh Jain",
@@ -15,7 +15,7 @@
     "followers": 2
   },
   "stats": {
-    "commits": 84,
+    "commits": 86,
     "pullRequests": 9,
     "issues": 1,
     "stars": 23,
@@ -76,20 +76,15 @@
     },
     {
       "name": "C++",
-      "bytes": 1532,
+      "bytes": 1994,
       "color": "#f34b7d"
     }
   ],
   "calendar": {
-    "totalContributions": 158,
+    "totalContributions": 160,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-30",
-            "contributionCount": 0,
-            "weekday": 2
-          },
           {
             "date": "2025-12-31",
             "contributionCount": 0,
@@ -2120,8 +2115,13 @@
           },
           {
             "date": "2026-12-30",
-            "contributionCount": 1,
+            "contributionCount": 3,
             "weekday": 3
+          },
+          {
+            "date": "2026-12-31",
+            "contributionCount": 0,
+            "weekday": 4
           }
         ]
       }
@@ -2161,7 +2161,7 @@
       "description": "My Data Structures and Algorithms solutions from LeetCode and GeeksforGeeks",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-29T16:11:51Z",
+      "pushedAt": "2026-12-30T16:05:32Z",
       "primaryLanguage": "C++"
     },
     {
@@ -2305,7 +2305,7 @@
       "description": "My personal GitHub profile",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-29T07:30:01Z",
+      "pushedAt": "2026-12-30T06:56:45Z",
       "primaryLanguage": "JavaScript"
     },
     {

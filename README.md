@@ -27,9 +27,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=fb985607">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=f2c76609">
-  <img alt="GitHub statistics for Viransh14" src="profile/cards/stats-dark.svg?v=fb985607" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=80c840d2">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=cfc82817">
+  <img alt="GitHub statistics for Viransh14" src="profile/cards/stats-dark.svg?v=80c840d2" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=b35351e0">
@@ -41,9 +41,9 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=aad99e51">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=fe305128">
-  <img alt="Contribution streak calendar for Viransh14" src="profile/cards/streak-dark.svg?v=aad99e51" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=90fcd096">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=1a8187f2">
+  <img alt="Contribution streak calendar for Viransh14" src="profile/cards/streak-dark.svg?v=90fcd096" width="100%">
 </picture>
 
 <br>
